@@ -1,8 +1,8 @@
 {
   "brand": "MK Studio VPN Service",
-  "updated_at": "2026-12-05 08:01:05 UTC",
-  "total_unique_raw": 33037,
-  "total_unique": 33037,
+  "updated_at": "2026-12-05 17:07:14 UTC",
+  "total_unique_raw": 33136,
+  "total_unique": 33136,
   "caps": {
     "max_all": 100000,
     "max_per_protocol": 100000,
@@ -11,14 +11,14 @@
     "chunk_lines": 1000
   },
   "counts": {
-    "all": 33037,
+    "all": 33136,
     "featured": 1500,
-    "vmess": 13594,
-    "vless": 11768,
-    "trojan": 1614,
-    "ss": 5896,
+    "vmess": 13666,
+    "vless": 11830,
+    "trojan": 1617,
+    "ss": 5859,
     "ssr": 58,
-    "hysteria2": 104,
+    "hysteria2": 103,
     "tuic": 3,
     "mixed_chunks": 34,
     "protocol_chunks": {
@@ -30,9 +30,9 @@
       "hysteria2": 1,
       "tuic": 1
     },
-    "countries_detected": 10041,
+    "countries_detected": 10063,
     "countries_unknown": 15000,
-    "country_files": 89
+    "country_files": 88
   },
   "countries": {
     "AE": 40,
@@ -49,8 +49,8 @@
     "BR": 29,
     "BY": 8,
     "BZ": 2,
-    "CA": 396,
-    "CH": 45,
+    "CA": 395,
+    "CH": 46,
     "CL": 5,
     "CN": 246,
     "CO": 1,
@@ -58,7 +58,7 @@
     "CR": 2,
     "CY": 6,
     "CZ": 17,
-    "DE": 1246,
+    "DE": 1242,
     "DK": 10,
     "DO": 3,
     "EE": 21,
@@ -67,7 +67,7 @@
     "EU": 24,
     "FI": 214,
     "FR": 272,
-    "GB": 365,
+    "GB": 364,
     "GL": 6,
     "GR": 7,
     "GS": 1,
@@ -77,13 +77,13 @@
     "ID": 12,
     "IE": 20,
     "IN": 50,
-    "IR": 606,
+    "IR": 605,
     "IS": 1,
-    "IT": 60,
-    "JP": 280,
+    "IT": 61,
+    "JP": 282,
     "KE": 1,
     "KG": 1,
-    "KR": 139,
+    "KR": 140,
     "KW": 1,
     "KZ": 27,
     "LI": 2,
@@ -106,20 +106,19 @@
     "PK": 1,
     "PL": 144,
     "PR": 1,
-    "PY": 1,
     "RO": 5,
     "RS": 2,
     "RU": 118,
     "SA": 4,
     "SC": 6,
     "SE": 75,
-    "SG": 343,
+    "SG": 342,
     "TH": 9,
     "TR": 218,
     "TW": 93,
     "UA": 5,
     "UM": 7,
-    "US": 3278,
+    "US": 3304,
     "UY": 1,
     "UZ": 3,
     "VN": 29,
@@ -130,7 +129,7 @@
     {
       "name": "barry-far-all",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
-      "added": 8657,
+      "added": 8649,
       "error": null
     },
     {
@@ -214,13 +213,13 @@
     {
       "name": "solispirit-all",
       "url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt",
-      "added": 12482,
+      "added": 12567,
       "error": null
     },
     {
       "name": "aliilapro-sub",
       "url": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt",
-      "added": 5292,
+      "added": 5316,
       "error": null
     },
     {
@@ -250,21 +249,21 @@
     {
       "name": "pawdroid-free-servers",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-      "added": 11,
+      "added": 9,
       "error": null
     }
   ],
   "files": {
-    "all_configs.txt": 33037,
-    "all_extracted_configs.txt": 33037,
-    "MK-Studio-VPN-All-Type.txt": 33037,
+    "all_configs.txt": 33136,
+    "all_extracted_configs.txt": 33136,
+    "MK-Studio-VPN-All-Type.txt": 33136,
     "MK-Studio-VPN.txt": 1500,
-    "vmess_configs.txt": 13594,
-    "vless_configs.txt": 11768,
-    "trojan_configs.txt": 1614,
-    "ss_configs.txt": 5896,
+    "vmess_configs.txt": 13666,
+    "vless_configs.txt": 11830,
+    "trojan_configs.txt": 1617,
+    "ss_configs.txt": 5859,
     "ssr_configs.txt": 58,
-    "hysteria2_configs.txt": 104,
+    "hysteria2_configs.txt": 103,
     "tuic_configs.txt": 3
   }
 }
