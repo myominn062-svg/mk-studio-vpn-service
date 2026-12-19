@@ -1,7 +1,7 @@
 # vmess
 
 Chunk size: **1000** configs per file.
-Total chunks: **18** · Total configs: **17582**
+Total chunks: **18** · Total configs: **17875**
 
 Use these when a single large list is too heavy for your client.
 
@@ -24,5 +24,5 @@ Use these when a single large list is too heavy for your client.
 | `MK-Studio-Protocol-Chunks-vmess-015.txt` | 1000 |
 | `MK-Studio-Protocol-Chunks-vmess-016.txt` | 1000 |
 | `MK-Studio-Protocol-Chunks-vmess-017.txt` | 1000 |
-| `MK-Studio-Protocol-Chunks-vmess-018.txt` | 582 |
+| `MK-Studio-Protocol-Chunks-vmess-018.txt` | 875 |
 
