@@ -1,7 +1,7 @@
 # vless
 
 Chunk size: **1000** configs per file.
-Total chunks: **12** · Total configs: **11195**
+Total chunks: **11** · Total configs: **10889**
 
 Use these when a single large list is too heavy for your client.
 
@@ -17,6 +17,5 @@ Use these when a single large list is too heavy for your client.
 | `MK-Studio-Protocol-Chunks-vless-008.txt` | 1000 |
 | `MK-Studio-Protocol-Chunks-vless-009.txt` | 1000 |
 | `MK-Studio-Protocol-Chunks-vless-010.txt` | 1000 |
-| `MK-Studio-Protocol-Chunks-vless-011.txt` | 1000 |
-| `MK-Studio-Protocol-Chunks-vless-012.txt` | 195 |
+| `MK-Studio-Protocol-Chunks-vless-011.txt` | 889 |
 
