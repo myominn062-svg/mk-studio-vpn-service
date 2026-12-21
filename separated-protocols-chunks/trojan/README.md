@@ -1,12 +1,12 @@
 # trojan
 
 Chunk size: **1000** configs per file.
-Total chunks: **2** · Total configs: **1505**
+Total chunks: **2** · Total configs: **1511**
 
 Use these when a single large list is too heavy for your client.
 
 | File | Count |
 |------|------:|
 | `MK-Studio-Protocol-Chunks-trojan-001.txt` | 1000 |
-| `MK-Studio-Protocol-Chunks-trojan-002.txt` | 505 |
+| `MK-Studio-Protocol-Chunks-trojan-002.txt` | 511 |
 
