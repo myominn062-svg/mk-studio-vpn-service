@@ -1,7 +1,7 @@
 # mixed-protocol-chunks
 
 Chunk size: **1000** configs per file.
-Total chunks: **39** · Total configs: **38749**
+Total chunks: **39** · Total configs: **38723**
 
 Use these when a single large list is too heavy for your client.
 
@@ -45,5 +45,5 @@ Use these when a single large list is too heavy for your client.
 | `MK-Studio-Mixed-Config-036.txt` | 1000 |
 | `MK-Studio-Mixed-Config-037.txt` | 1000 |
 | `MK-Studio-Mixed-Config-038.txt` | 1000 |
-| `MK-Studio-Mixed-Config-039.txt` | 749 |
+| `MK-Studio-Mixed-Config-039.txt` | 723 |
 
