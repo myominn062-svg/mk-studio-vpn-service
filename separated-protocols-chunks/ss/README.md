@@ -1,7 +1,7 @@
 # ss
 
 Chunk size: **1000** configs per file.
-Total chunks: **7** · Total configs: **6815**
+Total chunks: **5** · Total configs: **4773**
 
 Use these when a single large list is too heavy for your client.
 
@@ -11,7 +11,5 @@ Use these when a single large list is too heavy for your client.
 | `MK-Studio-Protocol-Chunks-ss-002.txt` | 1000 |
 | `MK-Studio-Protocol-Chunks-ss-003.txt` | 1000 |
 | `MK-Studio-Protocol-Chunks-ss-004.txt` | 1000 |
-| `MK-Studio-Protocol-Chunks-ss-005.txt` | 1000 |
-| `MK-Studio-Protocol-Chunks-ss-006.txt` | 1000 |
-| `MK-Studio-Protocol-Chunks-ss-007.txt` | 815 |
+| `MK-Studio-Protocol-Chunks-ss-005.txt` | 773 |
 
