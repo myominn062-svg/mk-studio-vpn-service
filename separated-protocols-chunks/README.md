@@ -4,11 +4,11 @@ Large protocol lists split into smaller files for lighter clients.
 
 | Protocol | Chunks | Configs |
 |----------|-------:|--------:|
-| [vmess/](./vmess/) | 9 | 8727 |
-| [vless/](./vless/) | 11 | 10439 |
-| [trojan/](./trojan/) | 2 | 1180 |
-| [ss/](./ss/) | 7 | 6977 |
-| [ssr/](./ssr/) | 1 | 83 |
-| [hysteria2/](./hysteria2/) | 1 | 105 |
+| [vmess/](./vmess/) | 9 | 8920 |
+| [vless/](./vless/) | 11 | 10829 |
+| [trojan/](./trojan/) | 2 | 1155 |
+| [ss/](./ss/) | 8 | 7021 |
+| [ssr/](./ssr/) | 1 | 57 |
+| [hysteria2/](./hysteria2/) | 1 | 108 |
 | [tuic/](./tuic/) | 0 | 0 |
 
